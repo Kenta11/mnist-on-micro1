@@ -1,0 +1,7 @@
+data/
+mnist
+mnist.b
+m1sim
+MSIM.LPT
+*.swp
+weights.txt
